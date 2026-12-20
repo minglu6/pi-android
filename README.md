@@ -224,4 +224,4 @@ Additional technical references, maintained in their existing languages:
 
 ## License
 
-Project code is licensed under the [MIT License](LICENSE). Third-party dependencies and bundled fonts retain their own licenses. Pi names, logos, and other brand assets are not granted under this project's MIT license; see [NOTICE.md](NOTICE.md).
+Project code is licensed under the [MITNC-1.0 License](LICENSE) (MIT + NO CLAUDE License). Third-party dependencies and bundled fonts retain their own licenses. Pi names, logos, and other brand assets are not granted under this project's license; see [NOTICE.md](NOTICE.md).
