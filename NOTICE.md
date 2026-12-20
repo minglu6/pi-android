@@ -32,9 +32,9 @@ The native Android UI takes visual inspiration from the Tokyo Night styling of [
 
 ## License boundaries
 
-- The project's own code is provided under the MIT License; see [`LICENSE`](LICENSE).
-- The project's MIT License does not grant rights to the Pi name, logo, trademarks, or other third-party brand assets.
-- Third-party dependencies, including AndroidX, Material Components, and OkHttp, remain subject to their own licenses and notices. Review the licenses of the resolved artifacts before redistribution; the project's MIT License is not a substitute for them.
+- The project's own code is provided under the MITNC-1.0 License (MIT + NO CLAUDE License); see [`LICENSE`](LICENSE).
+- The project's MITNC-1.0 License does not grant rights to the Pi name, logo, trademarks, or other third-party brand assets.
+- Third-party dependencies, including AndroidX, Material Components, and OkHttp, remain subject to their own licenses and notices. Review the licenses of the resolved artifacts before redistribution; the project's MITNC-1.0 License is not a substitute for them.
 - [`app/tools/fetch-aars.py`](app/tools/fetch-aars.py) generates `app/libs/manifest.json` when fetching dependencies. That generated file records artifact coordinates and SHA-256 checksums; it is not a license or brand-permission record.
 
 ## Bundled font attribution
@@ -45,7 +45,7 @@ The application bundles **MesloLGLDZ Nerd Font Mono**, Regular and Bold, in `app
 - Nerd Fonts patching code: Copyright (c) 2014 Ryan L McIntyre, licensed under MIT. See the bundled [Nerd Fonts MIT License](app/res/raw/nerd_fonts_mit.txt).
 - The bundled [font provenance notice](app/res/raw/meslo_nerd_notice.txt) records the source and local glyph subsetting; CJK text falls back to system fonts.
 
-Retain the applicable font license and attribution notices when redistributing these assets. The project's MIT License does not replace their licensing terms.
+Retain the applicable font license and attribution notices when redistributing these assets. The project's MITNC-1.0 License does not replace their licensing terms.
 
 ## Provider icons
 
