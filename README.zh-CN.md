@@ -224,4 +224,4 @@ adb install -r app/out/pi-android.apk
 
 ## 许可证
 
-项目代码采用 [MIT License](LICENSE)。第三方依赖及随包字体保留各自的许可证。Pi 名称、logo 及其他品牌素材不在本项目 MIT 许可的授权范围内，详见 [NOTICE.zh-CN.md](NOTICE.zh-CN.md)。
+项目代码采用 [MITNC-1.0 许可证](LICENSE)（MIT + NO CLAUDE）。第三方依赖及随包字体保留各自的许可证。Pi 名称、logo 及其他品牌素材不在本项目许可的授权范围内，详见 [NOTICE.zh-CN.md](NOTICE.zh-CN.md)。
