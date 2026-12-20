@@ -32,9 +32,9 @@ Pi Press Kit 将该标志描述为“Vector logo for light/dark usage and editor
 
 ## 许可证边界
 
-- 本项目自身的代码采用 MIT 许可证，见 [`LICENSE`](LICENSE)。
-- 本项目的 MIT 许可证不授予 Pi 名称、标志、商标或其他第三方品牌素材的使用权。
-- AndroidX、Material Components、OkHttp 等第三方依赖仍受各自的许可证及声明约束。再次分发前，应审查实际解析得到的依赖构件所附许可证；本项目的 MIT 许可证不能替代这些许可证。
+- 本项目自身的代码采用 MITNC-1.0 许可证（MIT + NO CLAUDE），见 [`LICENSE`](LICENSE)。
+- 本项目的 MITNC-1.0 许可证不授予 Pi 名称、标志、商标或其他第三方品牌素材的使用权。
+- AndroidX、Material Components、OkHttp 等第三方依赖仍受各自的许可证及声明约束。再次分发前，应审查实际解析得到的依赖构件所附许可证；本项目的 MITNC-1.0 许可证不能替代这些许可证。
 - [`app/tools/fetch-aars.py`](app/tools/fetch-aars.py) 在获取依赖时生成 `app/libs/manifest.json`。该生成文件记录构件坐标和 SHA-256 校验值，不是许可证或品牌授权记录。
 
 ## 内置字体署名
@@ -45,7 +45,7 @@ Pi Press Kit 将该标志描述为“Vector logo for light/dark usage and editor
 - Nerd Fonts 补丁代码：Copyright (c) 2014 Ryan L McIntyre，采用 MIT 许可证。见随附的 [Nerd Fonts MIT 许可证](app/res/raw/nerd_fonts_mit.txt)。
 - 随附的[字体来源声明](app/res/raw/meslo_nerd_notice.txt)记录了来源及本地字形子集化处理；中日韩文字回退到系统字体。
 
-再次分发这些素材时，应保留适用的字体许可证和署名声明。本项目的 MIT 许可证不能替代其许可条款。
+再次分发这些素材时，应保留适用的字体许可证和署名声明。本项目的 MITNC-1.0 许可证不能替代其许可条款。
 
 ## 供应商图标
 
